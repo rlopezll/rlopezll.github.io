@@ -38,15 +38,6 @@
                     hreflang="en"
                     href="/contact/"
                     /></url><url>
-            <loc>/gamedevchallenge/</loc><xhtml:link
-                        rel="alternate"
-                        hreflang="es"
-                        href="/es/gamedevchallenge/"
-                        /><xhtml:link
-                    rel="alternate"
-                    hreflang="en"
-                    href="/gamedevchallenge/"
-                    /></url><url>
             <loc>/gamejams/</loc><xhtml:link
                         rel="alternate"
                         hreflang="es"

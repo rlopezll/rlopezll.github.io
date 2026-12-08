@@ -3,38 +3,38 @@
   <channel>
     <title>GameJam 2024 :: GameDev Challenge</title>
     <link>https://camperforge.com/gamedevchallenge/gamejam-2024/index.html</link>
-    <description>Introducción Este año, 2024, la plataforma escogida es la Sega Mega Drive, también conocida como Sega Genesis, que salió en Europa en 1990 y compitió principalmente con la Super Nintendo. Se celebrará el fin de semana del 29 de noviembre al 1 de diciembre de 2024.&#xA;Video de presentación de la plataforma:</description>
+    <description>Introduction This year, 2024, the chosen platform is the Sega Mega Drive, also known as the Sega Genesis, which was released in Europe in 1990 and competed mainly with the Super Nintendo. The jam will take place over the weekend of 29 November to 1 December 2024.&#xA;Platform presentation video:</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Sat, 28 Dec 2024 21:48:13 +0200</lastBuildDate>
     <atom:link href="https://camperforge.com/gamedevchallenge/gamejam-2024/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Galeria</title>
+      <title>Gallery</title>
       <link>https://camperforge.com/gamedevchallenge/gamejam-2024/gallery/index.html</link>
       <pubDate>Sat, 28 Dec 2024 21:48:13 +0200</pubDate>
       <guid>https://camperforge.com/gamedevchallenge/gamejam-2024/gallery/index.html</guid>
-      <description>Fotos Participantes de la GameDevChallenge, se nos escaparon 2 a ultima hora, que faltan en la foto 😄 Foto del entorno donde estaba ubicada la GameDevChallenge 😍 La barbacoa no pudo faltar, gracias a Dani por alimentarnos a todos.&#x9;🤭</description>
+      <description>Photos GameDev Challenge participants. Two of us slipped away at the last minute and are missing from the photo 😄 The surroundings where the GameDev Challenge took place 😍 We couldn’t do without a barbecue. Thanks to Dani for feeding us all. 🤭</description>
     </item>
     <item>
-      <title>Documentación</title>
+      <title>Documentation</title>
       <link>https://camperforge.com/gamedevchallenge/gamejam-2024/docs/index.html</link>
       <pubDate>Fri, 25 Oct 2024 21:48:13 +0200</pubDate>
       <guid>https://camperforge.com/gamedevchallenge/gamejam-2024/docs/index.html</guid>
-      <description>Especificaciones CPU: Motorola 68000 de 16 bits a 7.61 MHz (PAL), 7.67 MHz (NTSC) RAM: 64 KB VRAM: 64 KB RAM de Audio: 8 KB Video: Procesador VDP con resolución de hasta 320x224 (NTSC), 320x240 (PAL). 64 colores (contando transparencias, 61 reales) en pantalla. Máximo de 80 sprites, 20 por línea. Sonido: Chip de sonido Yamaha YM2612 de 6 canales, con un chip adicional de sonido de 4 canales. SDK y Documentación Recomendamos usar el SDK SGDK, creado por Stephane Dallongeville, el más usado actualmente en la escena indie.</description>
+      <description>Specifications CPU: 16-bit Motorola 68000 at 7.61 MHz (PAL), 7.67 MHz (NTSC) RAM: 64 KB VRAM: 64 KB Audio RAM: 8 KB Video: VDP processor with resolution up to 320x224 (NTSC), 320x240 (PAL). 64 colours on screen (counting transparencies, 61 actual). Maximum of 80 sprites, 20 per line. Sound: 6-channel Yamaha YM2612 sound chip, plus an additional 4-channel sound chip. SDK and Documentation We recommend using the SGDK SDK, created by Stephane Dallongeville, the most widely used one in today’s indie scene.</description>
     </item>
     <item>
-      <title>Dónde ir</title>
-      <link>https://camperforge.com/gamedevchallenge/gamejam-2024/donde/index.html</link>
-      <pubDate>Fri, 25 Oct 2024 21:48:13 +0200</pubDate>
-      <guid>https://camperforge.com/gamedevchallenge/gamejam-2024/donde/index.html</guid>
-      <description>Información Ya tenemos reserva para el fin de semana del 29 de noviembre al 1 de diciembre.&#xA;El sitio es el siguiente: El Solei Bungalows.&#xA;Tenemos todo el espacio para nosotros, lo que incluye los bungalows y el comedor (donde instalaremos todo el equipo).&#xA;Información sobre el sitio:&#xA;Se incluyen sábanas. NO se incluyen toallas. Hay utensilios de cocina. Hay un mini horno en el comedor. Todos los bungalows incluyen microondas, cocina y baño. Hora de entrada:&#xA;Viernes a mediodía&#xA;Hora de salida:&#xA;Domingo a las 17:00</description>
-    </item>
-    <item>
-      <title>Juegos</title>
+      <title>Games</title>
       <link>https://camperforge.com/gamedevchallenge/gamejam-2024/games/index.html</link>
       <pubDate>Fri, 25 Oct 2024 21:48:13 +0200</pubDate>
       <guid>https://camperforge.com/gamedevchallenge/gamejam-2024/games/index.html</guid>
-      <description>Chonkin - WINNERS 🏆 Mejor Juego y Mejor Tech. Equipo: Missing Texture Miembros: David Soler, Quim Romo, David Gayete, Carlos de la Fuente, Enrique Rubio, Hannah Garcia, Miquel Izquierdo Juego PVP donde dos player luchan para echar a uno de ellos fuera de la plataforma.</description>
+      <description>Chonkin - WINNERS 🏆 Best Game and Best Tech. Team: Missing Texture Members: David Soler, Quim Romo, David Gayete, Carlos de la Fuente, Enrique Rubio, Hannah Garcia, Miquel Izquierdo PVP game where two players fight to knock each other off the platform.&#xA;J.S.T. Team: WIP Members: Alex Xamena, Dani Galacho, James Phelan, Manel Hidalgo, Óscar Boix, Ramón García Two-player split-screen spaceship game, where you can use different powers obtained by picking up items.</description>
+    </item>
+    <item>
+      <title>Getting there</title>
+      <link>https://camperforge.com/gamedevchallenge/gamejam-2024/donde/index.html</link>
+      <pubDate>Fri, 25 Oct 2024 21:48:13 +0200</pubDate>
+      <guid>https://camperforge.com/gamedevchallenge/gamejam-2024/donde/index.html</guid>
+      <description>Information We have a booking for the weekend of 29 November to 1 December.&#xA;The venue is: El Solei Bungalows.&#xA;We have the whole place to ourselves, including the bungalows and the dining hall (where we will set up all the equipment).&#xA;About the venue:&#xA;Bed sheets are included. Towels are NOT included. Kitchen utensils are available. There is a small oven in the dining hall. Every bungalow has a microwave, kitchen and bathroom. Check-in time:&#xA;Friday at midday&#xA;Check-out time:&#xA;Sunday at 17:00</description>
     </item>
   </channel>
 </rss>

@@ -3,31 +3,31 @@
   <channel>
     <title>GameJam 2023 :: GameDev Challenge</title>
     <link>https://camperforge.com/gamedevchallenge/gamejam-2023/index.html</link>
-    <description>Introducción Este año, 2023, la plataforma escogida es la Sony PlayStation, también conocida como PS o PS One, que salió en Europa en 1995 y compitió principalmente con la Nintendo 64 y el Sega Saturn. Se celebrará el fin de semana del 13 al 15 de enero de 2023.&#xA;Video de presentación de la plataforma:</description>
+    <description>Introduction This year, 2023, the chosen platform is the Sony PlayStation, also known as PS or PS One, which was released in Europe in 1995 and competed mainly with the Nintendo 64 and the Sega Saturn. The jam will take place over the weekend of 13 to 15 January 2023.&#xA;Platform presentation video:</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Fri, 25 Oct 2024 21:48:13 +0200</lastBuildDate>
     <atom:link href="https://camperforge.com/gamedevchallenge/gamejam-2023/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Documentación</title>
+      <title>Documentation</title>
       <link>https://camperforge.com/gamedevchallenge/gamejam-2023/docs/index.html</link>
       <pubDate>Fri, 25 Oct 2024 21:48:13 +0200</pubDate>
       <guid>https://camperforge.com/gamedevchallenge/gamejam-2023/docs/index.html</guid>
-      <description>Especificaciones CPU: R3000 a 33.8688 MHz RAM: 2 MB VRAM: 1 MB Nota: Ten en cuenta que no hay coma flotante (floats); los cálculos con decimales se pueden hacer, pero con coma fija. Frameworks Aquí tenéis el framework que hemos estado preparando. Está en una versión muy, muy temprana y seguiremos trabajando en los próximos días. Si alguien quiere colaborar, se lo agradeceremos mucho; abriremos un canal exclusivamente para quienes colaboren en el framework.</description>
+      <description>Specifications CPU: R3000 at 33.8688 MHz RAM: 2 MB VRAM: 1 MB Note: Keep in mind there is no floating point (floats); calculations with decimals are possible, but using fixed point. Frameworks Here is the framework we have been preparing. It is in a very, very early version and we will keep working on it over the coming days. If anyone wants to contribute, we would really appreciate it; we will open a channel exclusively for framework contributors.</description>
     </item>
     <item>
-      <title>Galeria</title>
+      <title>Gallery</title>
       <link>https://camperforge.com/gamedevchallenge/gamejam-2023/gallery/index.html</link>
       <pubDate>Fri, 25 Oct 2024 21:48:13 +0200</pubDate>
       <guid>https://camperforge.com/gamedevchallenge/gamejam-2023/gallery/index.html</guid>
-      <description>Fotos Todo listo para la GameJam 🚗 Cualquiera diria que son las tantas de la mañana! 🙆 Los ultimos en marchar 🤯 CDs Gold de los juegos de la GameJam 💗</description>
+      <description>Photos All set for the GameJam 🚗 You’d never guess it’s the early hours of the morning! 🙆 The last ones to leave 🤯 Gold CDs of the GameJam games 💗</description>
     </item>
     <item>
-      <title>Juegos</title>
+      <title>Games</title>
       <link>https://camperforge.com/gamedevchallenge/gamejam-2023/games/index.html</link>
       <pubDate>Fri, 25 Oct 2024 21:48:13 +0200</pubDate>
       <guid>https://camperforge.com/gamedevchallenge/gamejam-2023/games/index.html</guid>
-      <description>Ander Tanker Game Equipo: Anderfire Team Miembros: Alber del Arco, Ander Celaya, Miquel Izquierdo, Ramón García&#xA;Juego PVP con pantalla partida, de batallas de tanques (con bigote 😵).&#xA;Blacksmith Survivors Equipo: DEMO1 Team Miembros: Alex Xamena, Gabi Arroyo, James Phelan, Manel Hidalgo, Óscar Boix&#xA;Juego tipo Bullet Hell, en el que tienes que derrotar enemigos específicos mientras evitas a los demás.&#xA;Captain Rubens Seabot Adventure Game Equipo: TODO Team Miembros: Dani Galacho, David Serrat, David Soler, Enrique Rubio, Quim Romo&#xA;Juego loco de pilotar un barco que debe llegar a su destino en Novarama. El equipo usó Unreal para poder editar los niveles.&#xA;D.E.S.C.O.N.T.R.O.L - WINNERS 🏆 Equipo: Abathur Team Miembros: Arturo Galbete, Miriam Aranda, Ramón Viladomat, Rubén López&#xA;Juego cooperativo local en el que los jugadores deben controlar las maletas que pasan por cintas de aeropuerto, detectando si alguna lleva elementos peligrosos. Curiosamente, se usan gafas de cartón anaglifo para ocultar información a los jugadores.</description>
+      <description>Ander Tanker Game Team: Anderfire Team Members: Alber del Arco, Ander Celaya, Miquel Izquierdo, Ramón García&#xA;Split-screen PVP tank battle game (with moustaches 😵).&#xA;Blacksmith Survivors Team: DEMO1 Team Members: Alex Xamena, Gabi Arroyo, James Phelan, Manel Hidalgo, Óscar Boix&#xA;Bullet hell game where you have to defeat specific enemies while dodging the rest.&#xA;Captain Rubens Seabot Adventure Game Team: TODO Team Members: Dani Galacho, David Serrat, David Soler, Enrique Rubio, Quim Romo&#xA;A crazy game about steering a boat that has to reach its destination at Novarama. The team used Unreal to edit the levels.&#xA;D.E.S.C.O.N.T.R.O.L - WINNERS 🏆 Team: Abathur Team Members: Arturo Galbete, Miriam Aranda, Ramón Viladomat, Rubén López&#xA;Local co-op game where players must keep track of the suitcases moving along airport conveyor belts, spotting any that carry dangerous items. Interestingly, cardboard anaglyph glasses are used to hide information from the players.</description>
     </item>
   </channel>
 </rss>

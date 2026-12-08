@@ -3,7 +3,7 @@
   <channel>
     <title>FAQs :: GameDev Challenge</title>
     <link>https://camperforge.com/gamedevchallenge/faqs/index.html</link>
-    <description>Preguntas y Respuestas Nunca he estado en una Jam, ¿de qué va esto?&#xA;Una Jam es un evento en el que la gente compite con cierto reto. El reto normalmente es el tema del juego; en nuestro caso, lo es la plataforma y el tema.&#xA;¿Se duerme durante la Jam?&#xA;La idea es dormir relativamente poco. De hecho, puede que no haya camas para todos y tengamos que turnarnos para hacer una minisiesta.</description>
+    <description>Questions and Answers I’ve never been to a Jam, what is this all about?&#xA;A Jam is an event where people compete around a certain challenge. The challenge is usually the game’s theme; in our case, it is both the platform and the theme.&#xA;Do we sleep during the Jam?&#xA;The idea is to sleep relatively little. In fact, there may not be beds for everyone, so we might have to take turns for a quick nap.</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <atom:link href="https://camperforge.com/gamedevchallenge/faqs/index.xml" rel="self" type="application/rss+xml" />

@@ -3,7 +3,7 @@
   <channel>
     <title>GAMEDEV CHALLENGE :: GameDev Challenge</title>
     <link>https://camperforge.com/gamedevchallenge/index.html</link>
-    <description>GameDev Challenge es una game jam que se celebra anualmente y en la que se priorizan la colaboración, el aprendizaje y el reto por encima de todo.&#xA;Existen 4 reglas fundamentales:&#xA;La plataforma sobre la que se desarrolla es secreta y solo se desvela 1 mes antes del evento. El tema se decide al azar de entre varios candidatos, el mismo día del evento. La game jam empieza un viernes por la tarde (aproximadamente a las 20:00) y termina el domingo sobre las 12:00. Dado que normalmente dormimos y convivimos en un mismo recinto, y por temas de seguridad y comodidad para todos, solo se puede participar en el evento si se es invitado por alguien que ya esté participando. Por lo tanto, es un evento privado, accesible solo con invitación.</description>
+    <description>GameDev Challenge is a game jam held every year where collaboration, learning and the challenge itself come before everything else.&#xA;There are 4 core rules:&#xA;The development platform is secret and is only revealed 1 month before the event. The theme is drawn at random from several candidates on the day of the event. The game jam starts on a Friday evening (around 20:00) and ends on Sunday around 12:00. Since we usually sleep and stay together in the same venue, and for everyone’s safety and comfort, you can only take part if you are invited by someone who is already participating. It is therefore a private, invitation-only event.</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Fri, 25 Oct 2024 21:48:13 +0200</lastBuildDate>
@@ -13,21 +13,21 @@
       <link>https://camperforge.com/gamedevchallenge/faqs/index.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://camperforge.com/gamedevchallenge/faqs/index.html</guid>
-      <description>Preguntas y Respuestas Nunca he estado en una Jam, ¿de qué va esto?&#xA;Una Jam es un evento en el que la gente compite con cierto reto. El reto normalmente es el tema del juego; en nuestro caso, lo es la plataforma y el tema.&#xA;¿Se duerme durante la Jam?&#xA;La idea es dormir relativamente poco. De hecho, puede que no haya camas para todos y tengamos que turnarnos para hacer una minisiesta.</description>
+      <description>Questions and Answers I’ve never been to a Jam, what is this all about?&#xA;A Jam is an event where people compete around a certain challenge. The challenge is usually the game’s theme; in our case, it is both the platform and the theme.&#xA;Do we sleep during the Jam?&#xA;The idea is to sleep relatively little. In fact, there may not be beds for everyone, so we might have to take turns for a quick nap.</description>
     </item>
     <item>
       <title>GameJam 2023</title>
       <link>https://camperforge.com/gamedevchallenge/gamejam-2023/index.html</link>
       <pubDate>Fri, 25 Oct 2024 21:48:13 +0200</pubDate>
       <guid>https://camperforge.com/gamedevchallenge/gamejam-2023/index.html</guid>
-      <description>Introducción Este año, 2023, la plataforma escogida es la Sony PlayStation, también conocida como PS o PS One, que salió en Europa en 1995 y compitió principalmente con la Nintendo 64 y el Sega Saturn. Se celebrará el fin de semana del 13 al 15 de enero de 2023.&#xA;Video de presentación de la plataforma:</description>
+      <description>Introduction This year, 2023, the chosen platform is the Sony PlayStation, also known as PS or PS One, which was released in Europe in 1995 and competed mainly with the Nintendo 64 and the Sega Saturn. The jam will take place over the weekend of 13 to 15 January 2023.&#xA;Platform presentation video:</description>
     </item>
     <item>
       <title>GameJam 2024</title>
       <link>https://camperforge.com/gamedevchallenge/gamejam-2024/index.html</link>
       <pubDate>Fri, 25 Oct 2024 21:48:13 +0200</pubDate>
       <guid>https://camperforge.com/gamedevchallenge/gamejam-2024/index.html</guid>
-      <description>Introducción Este año, 2024, la plataforma escogida es la Sega Mega Drive, también conocida como Sega Genesis, que salió en Europa en 1990 y compitió principalmente con la Super Nintendo. Se celebrará el fin de semana del 29 de noviembre al 1 de diciembre de 2024.&#xA;Video de presentación de la plataforma:</description>
+      <description>Introduction This year, 2024, the chosen platform is the Sega Mega Drive, also known as the Sega Genesis, which was released in Europe in 1990 and competed mainly with the Super Nintendo. The jam will take place over the weekend of 29 November to 1 December 2024.&#xA;Platform presentation video:</description>
     </item>
   </channel>
 </rss>
